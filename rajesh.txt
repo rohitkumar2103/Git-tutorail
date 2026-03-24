@@ -1,1 +1,10 @@
 my name is Rajesh hai Noida Uttar Pradesh
+Repo ko Private kaise kare:
+GitHub open karo
+Apni repository open karo
+Upar tabs me “Settings” par click karo
+Scroll karo neeche → “Danger Zone” section milega
+Waha option hoga “Change repository visibility”
+“Make private” select karo
+Confirm karne ke liye repo ka naam type karna padega
+✅ Done
